@@ -1,9 +1,12 @@
 压测接口：/spu/goods/slow/10000023827800  
+由于服务器配置较低，本次压测线程数分别为200，300，400  
+
 # GC类型
 ## 默认类型
 ### 启动参数：
 ![image](https://github.com/Zkl-mango/java-study/assets/46810783/9f4a2cb9-1281-4145-8d8c-23cd6501be48)
 ### RT:
+
 ### TPS:
 ### GC 的统计信息、堆内存统计信息、吞吐量:
 
