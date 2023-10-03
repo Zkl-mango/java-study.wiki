@@ -31,13 +31,13 @@
 ### 启动参数：
 ![image](https://github.com/Zkl-mango/java-study/assets/46810783/e595ee11-01b0-4319-8e96-fd942b82556b)
 ### RT:
-![image](https://github.com/Zkl-mango/java-study/assets/46810783/8c1436ed-7d4c-4775-bdf0-651d91021fdf)
+![image](https://github.com/Zkl-mango/java-study/assets/46810783/5b2f0d5e-38d5-4d2c-9b61-e9e25139ca64)
 ### TPS:
-![image](https://github.com/Zkl-mango/java-study/assets/46810783/0ff1fa1f-792e-4508-8a84-cc048dde81b7)
+![image](https://github.com/Zkl-mango/java-study/assets/46810783/8c1436ed-7d4c-4775-bdf0-651d91021fdf)
 ### GC 的统计信息、堆内存统计信息、吞吐量:
 ![image](https://github.com/Zkl-mango/java-study/assets/46810783/e5e558a2-5591-4337-814d-f7eaac81178d)
 ![image](https://github.com/Zkl-mango/java-study/assets/46810783/5da8f561-a72a-41cc-8f8d-b79f2327f406)
-![image](https://github.com/Zkl-mango/java-study/assets/46810783/5b2f0d5e-38d5-4d2c-9b61-e9e25139ca64)
+![image](https://github.com/Zkl-mango/java-study/assets/46810783/0ff1fa1f-792e-4508-8a84-cc048dde81b7)
 ![image](https://github.com/Zkl-mango/java-study/assets/46810783/e5444c5a-15b2-4385-a19e-f0034f8082db)
 
 ## 全功能垃圾收集器G1组合
