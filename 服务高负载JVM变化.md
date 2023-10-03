@@ -13,13 +13,13 @@
 ![image](https://github.com/Zkl-mango/java-study/assets/46810783/c1b3e0b5-0fbd-4592-abea-03abcd26c73a)
 ![image](https://github.com/Zkl-mango/java-study/assets/46810783/9a7ff81d-7ce0-46d0-bcdc-3a53dbcb1ba2)
 ![image](https://github.com/Zkl-mango/java-study/assets/46810783/044f128e-1d3a-4199-9c74-3dd54f737e24)
-![image](https://github.com/Zkl-mango/java-study/assets/46810783/037e7a0f-f6c3-4354-a509-b1525c868ab6)
+![image](https://github.com/Zkl-mango/java-study/assets/46810783/10b8ea39-0271-48ef-9f74-3994fc6a07de)
 
 ## 吞吐量优先组合
 ### 启动参数：
 ![image](https://github.com/Zkl-mango/java-study/assets/46810783/c7a2c3d4-f97d-47f0-a61f-98fe8ad4f2f5)
 ### RT:
-![image](https://github.com/Zkl-mango/java-study/assets/46810783/10b8ea39-0271-48ef-9f74-3994fc6a07de)
+![image](https://github.com/Zkl-mango/java-study/assets/46810783/037e7a0f-f6c3-4354-a509-b1525c868ab6)
 ### TPS:
 ![image](https://github.com/Zkl-mango/java-study/assets/46810783/45fbb781-25d8-40e2-b69b-d7456d3cf040)
 ### GC 的统计信息、堆内存统计信息、吞吐量:
